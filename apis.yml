@@ -1,0 +1,30 @@
+aid: orgcount-com
+name: OrgCount
+description: 'OrgCount is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/orgcount-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-25'
+modified: '2026-12-25'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://orgcount.com/
+- type: Documentation
+  url: https://orgcount.com/mcp-server
+x-submission-notes: 'OWNER SUBMISSION. OrgCount gives Claude and other AI assistants company headcount,
+  hires, departures, attrition and talent flows, as counts by month and by department. Remote MCP server.
+  Sign in with OAuth. Free plan with 100 credits a month. MCP page: https://orgcount.com/mcp-server MCP
+  endpoint: https://mcp.orgcount.com/mcp (remote, OAuth sign-in) Contact: Tim Orgcount, https://orgcount.com/contact'
+x-submission-probe: 12-25 root 200, invented path 404; MCP 401 (OAuth)
